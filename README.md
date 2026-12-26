@@ -1,0 +1,2 @@
+# Ai-cam
+Automatic detection 
